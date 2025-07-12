@@ -1,46 +1,65 @@
-# Welcome to your Expo app 👋
+# react-native-tailwind-supabase-starter
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A starter template for building React Native apps using Expo, Tailwind CSS (via NativeWind), and Supabase for backend services.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **React Native** with Expo for fast cross-platform development
+- **Tailwind CSS** utility classes via [NativeWind](https://www.nativewind.dev/)
+- **Supabase** integration for authentication, database, and storage
+- Pre-configured for iOS, Android, and Web
+
+## Getting Started
+
+1. **Install dependencies** (using pnpm is recommended):
 
    ```bash
+   pnpm install
+   # or
    npm install
    ```
 
-2. Start the app
+2. **Set up environment variables**
+
+   - Copy `.env.example` to `.env` and fill in your Supabase credentials:
+     ```bash
+     cp .env.example .env
+     # Edit .env with your Supabase URL and anon key
+     ```
+
+3. **Start the app**
 
    ```bash
-   npx expo start
+   pnpm start
+   # or
+   npm run start
    ```
 
-In the output, you'll find options to open the app in a
+   You can open the app in a development build, Android emulator, iOS simulator, or Expo Go.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+4. **Using Tailwind CSS**
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+   - Utility classes are available via [NativeWind](https://www.nativewind.dev/quick-starts/expo).
+   - Edit `tailwind.config.js` to customize your design system.
 
-## Get a fresh project
+5. **Using Supabase**
 
-When you're ready, run:
+   - Supabase is pre-configured in `lib/supabase.ts`.
+   - Use the Supabase client for authentication, database, and storage operations.
+
+## Resetting the Project
+
+To start with a blank app directory:
 
 ```bash
-npm run reset-project
+pnpm run reset-project
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
 ## Learn more
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- [Expo documentation](https://docs.expo.dev/)
+- [NativeWind docs](https://www.nativewind.dev/)
+- [Supabase docs](https://supabase.com/docs)
 
 ## Join the community
 
